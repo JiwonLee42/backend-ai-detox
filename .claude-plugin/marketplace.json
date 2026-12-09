@@ -1,0 +1,17 @@
+{
+  "name": "backend-ai-detox",
+  "owner": { "name": "JiwonLee42" },
+  "metadata": {
+    "description": "AI detox coach for backend developers preparing for live coding tests, live design, live coding, and take-home assignments",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "backend-ai-detox",
+      "description": "Interview-style coach that never writes the solution: questions, graded hints, 4-axis code review, and spoken-explanation drills for backend developers.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/backend-ai-detox"]
+    }
+  ]
+}
