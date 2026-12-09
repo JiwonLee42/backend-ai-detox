@@ -33,6 +33,13 @@
 npx skills add JiwonLee42/backend-ai-detox
 ```
 
+Codex에서 쓰려면 아래처럼 복사하세요.
+
+```bash
+git clone https://github.com/JiwonLee42/backend-ai-detox
+cp -R backend-ai-detox/skills/backend-ai-detox ~/.codex/skills/
+```
+
 ### 직접 복사
 
 `skills/backend-ai-detox/` 폴더를 에이전트의 스킬 폴더에 복사합니다.
@@ -40,6 +47,7 @@ npx skills add JiwonLee42/backend-ai-detox
 | 에이전트 | 위치 |
 |---|---|
 | Claude Code | `~/.claude/skills/` |
+| OpenAI Codex | `~/.codex/skills/` (또는 `~/.agents/skills/`) |
 | 그 외 `SKILL.md`를 지원하는 에이전트 | 해당 에이전트의 skills 폴더 |
 
 ### 일반 챗봇
